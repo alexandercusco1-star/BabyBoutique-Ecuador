@@ -2,9 +2,9 @@
   {
     "id": "BODY-001",
     "codigo": "001",
-    "nombre": "Body Todos los Colores",
+    "nombre": "Monos Todos los Colores",
     "categoria": "Bodies",
-    "precio": 9.50,
+    "precio": 9.00,
     "precioMediaDocena": 7.50,
     "precioDocena": 6.50,
     "tallas": ["0 a 6 meses", "6 a 12 meses", "12 a 18 meses", "18 a 24 meses"],
