@@ -4,12 +4,12 @@
     "codigo": "001",
     "nombre": "Monos Todos los Colores",
     "categoria": "Bodies",
-    "precio": 9.00,
-    "precioMediaDocena": 7.50,
-    "precioDocena": 6.50,
+    "precio": 10.50,
+    "precioMediaDocena": 10.00,
+    "precioDocena": 9,00,
     "tallas": ["0 a 6 meses", "6 a 12 meses", "12 a 18 meses", "18 a 24 meses"],
     "tela": "Por definir",
-    "clima": "Todo clima",
+    "clima": "Frio",
     "imagen_principal": "assets/productos/body001/IMG-20261126-WA0007.jpg",
     "colores": [
       {
@@ -33,7 +33,7 @@
     "precioDocena": 13.00,
     "tallas": ["0 a 6 meses", "6 a 12 meses", "12 a 18 meses", "18 a 24 meses"],
     "tela": "Por definir",
-    "clima": "Frío / Templado",
+    "clima": "Frío",
     "imagen_principal": "assets/productos/conjunto001/Calentador_3_piezas_colores.jpeg",
     "colores": [
       {
@@ -57,7 +57,7 @@
     "precioDocena": 11.50,
     "tallas": ["0 a 6 meses", "6 a 12 meses", "12 a 18 meses", "18 a 24 meses"],
     "tela": "Por definir",
-    "clima": "Todo clima",
+    "clima": "Frio",
     "imagen_principal": "assets/productos/conjunto002/IMG-20261126-WA0005.jpg",
     "colores": [
       {
@@ -81,7 +81,7 @@
     "precioDocena": 10.00,
     "tallas": ["0 a 6 meses", "6 a 12 meses", "12 a 18 meses", "18 a 24 meses"],
     "tela": "Por definir",
-    "clima": "Fresco",
+    "clima": "Frio",
     "imagen_principal": "assets/productos/buso/Buso_colores.jpeg",
     "colores": [
       {
@@ -105,7 +105,7 @@
     "precioDocena": 13.00,
     "tallas": ["0 a 6 meses", "6 a 12 meses", "12 a 18 meses", "18 a 24 meses"],
     "tela": "Por definir",
-    "clima": "Todo clima",
+    "clima": "Frio",
     "imagen_principal": "assets/productos/terno001/Terno_colores.jpeg",
     "colores": [
       {
